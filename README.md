@@ -9,9 +9,9 @@
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?logo=windows)](docs/USER-GUIDE.md)
 [![C Sharp](https://img.shields.io/badge/C%23-.NET%20Framework-9b7bea)](src/)
 [![Regression checks](https://img.shields.io/badge/local%20regression-85%20passed-35b88f)](TEST-REPORT.md)
-[![Build](https://github.com/vikrant-project/antigravity-auto-continue/actions/workflows/build.yml/badge.svg)](https://github.com/vikrant-project/antigravity-auto-continue/actions/workflows/build.yml)
+[![Build](https://github.com/dreamagent-xyz/antigravity-auto-continue/actions/workflows/build.yml/badge.svg)](https://github.com/dreamagent-xyz/antigravity-auto-continue/actions/workflows/build.yml)
 
-[**Download Windows EXE**](https://github.com/vikrant-project/antigravity-auto-continue/releases/latest) · [User guide](docs/USER-GUIDE.md) · [Test evidence](TEST-REPORT.md) · [Report an issue](https://github.com/vikrant-project/antigravity-auto-continue/issues)
+[**Download Windows EXE**](https://github.com/dreamagent-xyz/antigravity-auto-continue/releases/latest) · [User guide](docs/USER-GUIDE.md) · [Test evidence](TEST-REPORT.md) · [Report an issue](https://github.com/dreamagent-xyz/antigravity-auto-continue/issues)
 
 </div>
 
@@ -25,7 +25,7 @@ A native Windows dashboard puts the countdown, send count, activity, model allow
 
 ## Start in a minute
 
-1. Download **AntiGravityRepeater-Windows.zip** from [Releases](https://github.com/vikrant-project/antigravity-auto-continue/releases/latest) and extract it.
+1. Download **AntiGravityRepeater-Windows.zip** from [Releases](https://github.com/dreamagent-xyz/antigravity-auto-continue/releases/latest) and extract it.
 2. Keep AntiGravity IDE open and signed in. Run `AntiGravityRepeater.exe`.
 3. Select your actual work conversation. Enter `continue` or your own follow-up.
 4. Set an idle delay and repeat limit, then press **Start repeating**.

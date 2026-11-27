@@ -1,4 +1,4 @@
-param([string]$Owner='vikrant-project',[string]$Repo='antigravity-auto-continue')
+param([string]$Owner='dreamagent-xyz',[string]$Repo='antigravity-auto-continue')
 $ErrorActionPreference='Stop'
 if(-not $env:GH_TOKEN){throw 'Supply GH_TOKEN in process environment.'}
 $headers=@{Authorization=('Bearer '+$env:GH_TOKEN);Accept='application/vnd.github+json';'X-GitHub-Api-Version'='2022-11-28';'User-Agent'='AntiGravity-Repeater-Publisher'}
